@@ -1,0 +1,31 @@
+Government Manager - Its a simulator of how to manage the government, you pass in various parameters like interestRates to see how it will affect different things.
+
+EconomyManager-
+
+Students will adjust the InterestRate along with different variables unique to their economy [Main parameter: interest rate, Background Parameter: elasticity, timeLag] returns [newInflationRate] or a [newUnemploymentRate] or a new 
+
+
+Foreign Countries Class-
+
+    (Integer) animosityScale - ranks countries 1-10 out of there friendliness enminity
+    (String) countryName -  the name of the foreign country.
+
+    Constructor(animosityScale, countryName)
+
+
+
+ForeignPolicyManager-
+
+    [ForeignCountries] Would be sorted across Enemosity Scale, via merge sort with recursion.
+
+Main Function -
+
+1. Set up the Economy and Foreign Policy Baseline.
+2. Have a scanner.
+3. Have the scanner say each time wether the user wants to continue playing.
+4. Continue playing means call one function, meaning call setInflation or setUnemployment.
+5. When the user wants to stop playing, the code will tell the user if the state of the nation is in a good bad or not significantly better or worse then how it was before.
+
+if inflation is better, unemployment is better, gdp is better, and enmity measured by averague enminity in the list of foreign countries is lower, then print much better.
+else if they are all worse off than before print much worse.
+else some is better or some is worse, than it is "Not significantly better or worse"
